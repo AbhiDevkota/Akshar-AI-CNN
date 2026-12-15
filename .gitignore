@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local data: images and generated manifest stay out of git.
+# Layout is documented in data/README.md.
+data/raw/*
+!data/raw/.gitkeep
+data/manifest.csv
+data/processed/
+
+# Training outputs and checkpoints
+runs/*
+*.pt
+*.pth
